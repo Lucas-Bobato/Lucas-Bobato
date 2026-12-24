@@ -7,7 +7,7 @@ I build and run products end to end: database, APIs, real-time pipelines, UI, bi
 
 ## ⭐ Featured: AutoTracker — [autotracker.app.br](https://autotracker.app.br)
 
-A production SaaS I founded, built and operate solo. **60 paying users.**
+A production SaaS I founded, built and operate solo. **70+ paying users.**
 *(Commercial product — the source code is private.)*
 
 - **Real-time +EV odds scanner** across **33+ bookmakers**
