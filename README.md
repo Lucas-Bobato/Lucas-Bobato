@@ -10,7 +10,7 @@ I build and run products end to end: database, APIs, real-time pipelines, UI, bi
 A production SaaS I founded, built and operate solo. **70+ paying users.**
 *(Commercial product — the source code is private.)*
 
-- **Real-time +EV odds scanner** across **33+ bookmakers**
+- **Real-time +EV odds scanner** across **118 bookmakers**
 - **Async Telegram bot** for alerts and automatic bet tracking
 - **React / TypeScript dashboard** with live updates over WebSockets
 - **Recurring billing** with Stripe subscriptions
@@ -54,3 +54,44 @@ flowchart LR
 ## 📫 Contact
 
 [LinkedIn](https://www.linkedin.com/in/lucasbobato) · lucasbobato88@gmail.com
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
